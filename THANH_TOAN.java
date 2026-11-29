@@ -1,37 +1,10 @@
 package DO_AN_OOP;
-
-public class THANH_TOAN {
-    private HOA_DON hoaDon;
-    private String phuongThuc;
-    private boolean daThanhToan;
-
-    public THANH_TOAN(HOA_DON hoaDon, String phuongThuc) {
-        this.hoaDon = hoaDon;
-        this.phuongThuc = phuongThuc;
-        this.daThanhToan = false;
-    }
-
-    public boolean thanhToan() {
-        if (hoaDon.tinhThanhTien() >= 0) {
-            daThanhToan = true;
-        }
-        return daThanhToan;
-    }
-
-    public String hienThiHoaDon() {
-        return "========== HOA DON ==========\n"
-            + "Ma hoa don: " + hoaDon.getMaHoaDon() + "\n"
-            + "Khach hang: " + hoaDon.getTenKhachHang() + "\n"
-            + "San pham: " + hoaDon.getTenSanPham() + "\n"
-            + "Don gia: " + String.format("%,.0f", hoaDon.getDonGia()) + " VND\n"
-            + "So luong: " + hoaDon.getSoLuong() + "\n"
-            + "Tong tien: " + String.format("%,.0f", hoaDon.tinhTongTien()) + " VND\n"
-            + "Giam gia: " + hoaDon.getGiamGia() + "%\n"
-            + "Tien giam: " + String.format("%,.0f", hoaDon.tinhTienGiam()) + " VND\n"
-            + "Thanh tien: " + String.format("%,.0f", hoaDon.tinhThanhTien()) + " VND\n"
-            + "Phuong thuc: " + phuongThuc + "\n"
-            + "Trang thai: " + (daThanhToan ? "Da thanh toan" : "Chua thanh toan")
-            + "\n=============================";
-    }
+/** Lớp cha trừu tượng: các hình thức thanh toán thực hiện khác nhau (đa hình). */
+public abstract class THANH_TOAN implements IHienThi {
+    protected final String maThanhToan; protected final HoaDon hoaDon; protected final long soTien;
+    protected String trangThai="THANH_CONG";
+    public ThanhToan(String ma,HoaDon hd,long tien){if(hd==null||tien<0)throw new IllegalArgumentException("Thông tin thanh toán không hợp lệ.");maThanhToan=ma;hoaDon=hd;soTien=tien;}
+    public abstract String getPhuongThuc();
+    public String getMaThanhToan(){return maThanhToan;} public long getSoTien(){return soTien;}
+    @Override public void hienThi(){System.out.println(maThanhToan+" | "+hoaDon.getMaHoaDon()+" | "+getPhuongThuc()+" | "+soTien+" | "+trangThai);}
 }
-
