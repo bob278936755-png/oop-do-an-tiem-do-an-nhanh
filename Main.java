@@ -22,6 +22,7 @@ public class Main {
             System.out.println("5. Xac dinh khach hang khi lap hoa don (thu)");
             System.out.println("6. Quan ly san pham (giao dien)");
             System.out.println("7. Quan ly san pham (console)");
+            System.out.println("8. Xuat hoa don va thanh toan");
             System.out.println("0. Thoat");
             System.out.print("Chon: ");
 
@@ -60,6 +61,12 @@ public class Main {
 
                 case 7:
                     QuanLySanPham.menu(sc);
+                    break;
+
+                case 8:
+                    SwingUtilities.invokeLater(() ->
+                            new QUAN_LY_HOA_DON().setVisible(true)
+                    );
                     break;
 
                 case 0:
