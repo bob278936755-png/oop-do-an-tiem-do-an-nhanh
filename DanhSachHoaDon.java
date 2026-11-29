@@ -1,5 +1,4 @@
 package DO_AN_OOP;
-/** Kho hóa đơn: mảng thuần, không sử dụng ArrayList. */
 public class DanhSachHoaDon implements IHienThi {
     private HoaDon[] ds=new HoaDon[20]; 
     private int n;
