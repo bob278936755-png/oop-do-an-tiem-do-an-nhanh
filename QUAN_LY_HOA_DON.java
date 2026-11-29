@@ -23,7 +23,7 @@ public class QUAN_LY_HOA_DON extends JFrame {
     public QUAN_LY_HOA_DON() {
         setTitle("QUAN LY HOA DON & THANH TOAN");
         setSize(650, 650);
-        setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+        setDefaultCloseOperation(JFrame.DISPOSE_ON_CLOSE);
         setLocationRelativeTo(null);
 
         JPanel panel = new JPanel(new GridLayout(7, 2, 10, 10));
