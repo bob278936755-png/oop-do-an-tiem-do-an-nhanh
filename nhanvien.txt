@@ -1,0 +1,8 @@
+#MANV|HOTEN|CHUCVU|LUONG
+NV01;Nguyen Thi Nga;Thu ngan;4500000.0
+NV02;Le Van Tai;Thu ngan;4500000.0
+NV03;Tran Ngoc Tu;Phuc vu;4000000.0
+NV04;Tran Trong Tinh;Thu ngan;4500000.0
+NV05;Nguyen Van Truc;Bep;5000000.0
+NV06;Huynh Huu Nghia;Phu bep;4500000.0
+NV07;Bui Tan Nam;Phu bep;4500000.0
