@@ -1,0 +1,10 @@
+K01;Nguyen Van;Bach;1054900.0
+K02;Le Van;Thanh;140100.0
+K03;Le Minh;Khoa;131650.0
+K04;Pham Thu;Lan;0.0
+K05;Hoang Bao;Ngoc;0.0
+K06;Pham Tien;Dat;220250.0
+K07;Nguyen Ngoc Nhu;Y;990275.0
+K08;Nguyen Van;Trang;323400.0
+K09;Le Minh;Dung;0.0
+K10;Ngo Duc;Dung;0.0

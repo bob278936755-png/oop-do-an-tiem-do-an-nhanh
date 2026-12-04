@@ -1,0 +1,10 @@
+N01;Ga Ben Tre;TP.HCM
+N02;Banh Mi Huynh Hoa;TP.HCM
+N03;My Sasin;TP.HCM
+N04;The Pizza Company;TP.HCM
+N05;Thuc Pham Sach;TP.HCM
+N06;Pepsico;Ha Noi
+N07;Coca Cola;Da Nang
+N08;Hong Tra Ngo Gia;TP.HCM
+N09;Luc Tra Thang Hoa;TP.HCM
+N10;Tra Sua Vien Vien;TP.HCM

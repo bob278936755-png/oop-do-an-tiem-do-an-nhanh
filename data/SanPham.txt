@@ -1,0 +1,20 @@
+DOAN;DA01;Hamburger bo;120;35000.0;phan;Hamburger;M
+DOAN;DA02;Burger ga;95;32000.0;phan;Burger ga;M
+DOAN;DA03;Ga ran;150;28000.0;mieng;Ga ran;M
+DOAN;DA04;Khoai tay chien;180;22000.0;phan;Do chien;M
+DOAN;DA05;Pizza hai san;45;89000.0;cai;Pizza;L
+DOAN;DA06;Hotdog xuc xich;80;25000.0;cai;Hotdog;M
+DOAN;DA07;Sandwich trung;70;27000.0;phan;Sandwich;M
+DOAN;DA08;Mi Y sot bo bam;65;45000.0;phan;Mi Y;M
+DOAN;DA09;Ga vien chien;110;30000.0;phan;Do chien;M
+DOAN;DA10;Burger phomai;90;42000.0;phan;Hamburger;L
+DOUONG;DU01;Coca Cola;200;15000.0;lon;Nuoc ngot;M
+DOUONG;DU02;Pepsi;180;15000.0;lon;Nuoc ngot;M
+DOUONG;DU03;Tra sua tran chau;85;35000.0;ly;Tra sua;M
+DOUONG;DU04;Tra dao;75;28000.0;ly;Tra trai cay;M
+DOUONG;DU05;Nuoc cam ep;60;30000.0;ly;Nuoc ep;M
+DOUONG;DU06;Nuoc suoi;240;10000.0;chai;Nuoc dong chai;M
+DOUONG;DU07;Sua tuoi;100;18000.0;hop;Sua;M
+DOUONG;DU08;Cafe sua da;55;25000.0;ly;Ca phe;M
+DOUONG;DU09;Sinh to dau;40;32000.0;ly;Sinh to;M
+DOUONG;DU10;Matcha latte;50;38000.0;ly;Tra sua;L
