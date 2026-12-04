@@ -1,5 +1,5 @@
 
-package model;
+package DO_AN_OOP.model;
 
 public class DoUong extends SanPham {
     private String loaiDoUong;

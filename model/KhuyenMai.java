@@ -1,3 +1,7 @@
+package DO_AN_OOP.model;
+
+import DO_AN_OOP.interfaces.IHienThi;
+
 /** Chương trình khuyến mãi. doiTuong: TAT_CA hoặc THANH_VIEN. */
 public class KhuyenMai implements IHienThi {
     private String maKM;
@@ -25,7 +29,7 @@ public class KhuyenMai implements IHienThi {
     /** Khách có được áp dụng khuyến mãi này không? (khach = null: khách lẻ) */
     public boolean apDungCho(KhachHang khach) {
         if (doiTuong.equals("TAT_CA")) return true;
-        return khach instanceof ThanhVien;
+        return khach instanceof KhachHang.ThanhVien;
     }
 
     public String toFileString() {

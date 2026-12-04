@@ -1,4 +1,4 @@
-package interfaces;
+package DO_AN_OOP.interfaces;
 
 public interface IFile {
     void docFile(String tenFile); // đọc dữ liệu từ file txt vào danh sách

@@ -1,8 +1,8 @@
 
-package model;
+package DO_AN_OOP.model;
 
-import interfaces.IFile;
-import interfaces.IQuanLy;
+import DO_AN_OOP.interfaces.IFile;
+import DO_AN_OOP.interfaces.IQuanLy;
 import java.io.*;
 import java.util.*;
 

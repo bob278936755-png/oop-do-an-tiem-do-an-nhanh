@@ -1,16 +1,16 @@
-package model;
+package DO_AN_OOP.model;
 
-import interfaces.IFile;
-import interfaces.IQuanLy;
-import model.CTPNH;
-import model.NhaCungCap;
-import model.NhanVien;
-import model.PNH;
-import model.SanPham;
-import model.QLDSCTPNH;
-import model.QLDSNCC;
-import model.QLDSNV;
-import model.QLDSSP;
+import DO_AN_OOP.interfaces.IFile;
+import DO_AN_OOP.interfaces.IQuanLy;
+import DO_AN_OOP.model.CTPNH;
+import DO_AN_OOP.model.NhaCungCap;
+import DO_AN_OOP.model.NhanVien;
+import DO_AN_OOP.model.PNH;
+import DO_AN_OOP.model.SanPham;
+import DO_AN_OOP.model.QLDSCTPNH;
+import DO_AN_OOP.model.QLDSNCC;
+import DO_AN_OOP.model.QLDSNV;
+import DO_AN_OOP.model.QLDSSP;
 
 import java.io.*;
 import java.time.LocalDate;

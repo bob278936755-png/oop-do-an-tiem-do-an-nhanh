@@ -1,4 +1,4 @@
-package model;
+package DO_AN_OOP.model;
 
 import java.util.Scanner;
 
@@ -10,10 +10,10 @@ public class QLDSNCC {
         int opt;
         do {
             System.out.println("\n--- QUAN LY NHA CUNG CAP ---");
-            System.out.println("1. Nhap n nha cung cap dau tien");
+            System.out.println("1. Nhap nha cung cap dau tien");
             System.out.println("2. Xem danh sach");
             System.out.println("3. Them 1 nha cung cap");
-            System.out.println("4. Them k nha cung cap");
+            System.out.println("4. Them nhieu nha cung cap");
             System.out.println("5. Sua nha cung cap");
             System.out.println("6. Xoa nha cung cap");
             System.out.println("7. Tim kiem");

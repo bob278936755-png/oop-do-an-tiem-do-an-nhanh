@@ -1,5 +1,4 @@
-package model;
-
+package DO_AN_OOP.model;
 
 import java.util.Scanner;
 
@@ -14,10 +13,10 @@ public class QLDSPNH {
         int opt;
         do {
             System.out.println("\n--- QUAN LY PHIEU NHAP HANG ---");
-            System.out.println("1. Nhap n phieu nhap dau tien");
+            System.out.println("1. Nhap phieu nhap dau tien");
             System.out.println("2. Xem danh sach");
             System.out.println("3. Them 1 phieu nhap");
-            System.out.println("4. Them k phieu nhap");
+            System.out.println("4. Them nhieu phieu nhap");
             System.out.println("5. Sua phieu nhap");
             System.out.println("6. Xoa phieu nhap");
             System.out.println("7. Tim kiem");

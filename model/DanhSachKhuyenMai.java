@@ -1,3 +1,5 @@
+package DO_AN_OOP.model;
+
 import java.io.*;
 
 /** Lớp danh sách khuyến mãi - dùng mảng thường. */

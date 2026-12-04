@@ -1,4 +1,4 @@
-package model;
+package DO_AN_OOP.model;
 
 import java.util.Scanner;
 
@@ -10,10 +10,10 @@ public class QLDSKH {
         int opt;
         do {
             System.out.println("\n--- QUAN LY KHACH HANG ---");
-            System.out.println("1. Nhap n khach hang dau tien");
+            System.out.println("1. Nhap khach hang dau tien");
             System.out.println("2. Xem danh sach");
             System.out.println("3. Them 1 khach hang");
-            System.out.println("4. Them k khach hang");
+            System.out.println("4. Them nhieu khach hang");
             System.out.println("5. Sua khach hang");
             System.out.println("6. Xoa khach hang");
             System.out.println("7. Tim kiem");

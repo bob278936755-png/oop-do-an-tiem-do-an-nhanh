@@ -1,4 +1,4 @@
-package interfaces;
+package DO_AN_OOP.interfaces;
 
 public interface IQuanLy<T> {
     void nhapN(); // a. nhập n phần tử đầu tiên

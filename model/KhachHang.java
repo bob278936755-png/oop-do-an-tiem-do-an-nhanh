@@ -1,4 +1,4 @@
-package model;
+package DO_AN_OOP.model;
 
 import java.util.Scanner;
 
@@ -93,5 +93,37 @@ public class KhachHang {
         hoLot = p[1];
         ten = p[2];
         tongTienMuaHang = Double.parseDouble(p[3]);
+    }
+
+    public class ThanhVien extends KhachHang {
+
+        private int diemTichLuy;
+
+        public ThanhVien() {
+            super();
+            this.diemTichLuy = 0;
+        }
+
+        public int getDiemTichLuy() {
+            return diemTichLuy;
+        }
+
+        public void setDiemTichLuy(int diemTichLuy) {
+            if (diemTichLuy >= 0) {
+                this.diemTichLuy = diemTichLuy;
+            }
+        }
+
+        public void congDiem(int diem) {
+            if (diem > 0) {
+                this.diemTichLuy += diem;
+            }
+        }
+
+        @Override
+        public String toString() {
+            return super.toString()
+                    + " | Diem tich luy: " + diemTichLuy;
+        }
     }
 }

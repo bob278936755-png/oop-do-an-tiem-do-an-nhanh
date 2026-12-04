@@ -1,7 +1,7 @@
-package model;
+package DO_AN_OOP.model;
 
-import interfaces.IFile;
-import interfaces.IQuanLy;
+import DO_AN_OOP.interfaces.IFile;
+import DO_AN_OOP.interfaces.IQuanLy;
 import java.io.*;
 import java.util.*;
 
@@ -75,7 +75,7 @@ public class DSNV implements IQuanLy<NhanVien>, IFile {
 
     @Override
     public void themK() {
-        System.out.print("Nhap k nhan vien muon them: ");
+        System.out.print("Nhap nhung nhan vien muon them: ");
         int k = sc.nextInt();
         sc.nextLine();
         for (int i = 0; i < k; i++) {

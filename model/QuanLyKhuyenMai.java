@@ -1,3 +1,5 @@
+package DO_AN_OOP.model;
+
 import java.util.Scanner;
 
 /** Lớp quản lý danh sách khuyến mãi. */

@@ -1,9 +1,9 @@
-package model;
+package DO_AN_OOP.model;
 
-import interfaces.IFile;
-import interfaces.IQuanLy;
-import model.NhaCungCap;
-import model.QLDSPNH;
+import DO_AN_OOP.interfaces.IFile;
+import DO_AN_OOP.interfaces.IQuanLy;
+import DO_AN_OOP.model.NhaCungCap;
+import DO_AN_OOP.model.QLDSPNH;
 
 import java.io.*;
 import java.util.*;
@@ -78,7 +78,7 @@ public class DSNCC implements IQuanLy<NhaCungCap>, IFile {
 
     @Override
     public void themK() {
-        System.out.print("Nhap k nha cung cap muon them: ");
+        System.out.print("Nhap nhung nha cung cap muon them: ");
         int k = sc.nextInt();
         sc.nextLine();
         for (int i = 0; i < k; i++) {
