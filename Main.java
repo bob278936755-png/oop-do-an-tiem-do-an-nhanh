@@ -1,231 +1,82 @@
-
 package DO_AN_OOP;
 
 import java.util.Scanner;
-import javax.swing.SwingUtilities;
+import model.QLDA;
+import model.QLDSSP;
+import model.QLDSKH;
+import model.QLDSNV;
+import model.QLDSNCC;
+import model.QLDSHD;
+import model.QLDSPNH;
+import model.QLDSCTHD;
+import model.QLDSCTPNH;
 
 public class Main {
     public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in, "UTF-8");
+        Scanner sc = new Scanner(System.in);
 
-        QuanLyKhachHang qlKH = new QuanLyKhachHang(sc);
-        QuanLyKhuyenMai qlKM = new QuanLyKhuyenMai(sc);
-        QUAN_LY_NHAN_VIEN qlNV = new QUAN_LY_NHAN_VIEN();
-
+        // Nap du lieu tu cac file txt cua folder model
+        QLDA.docTatCa();
 
         int chon;
-
         do {
             System.out.println("\n===== QUAN LY CUA HANG DO AN NHANH =====");
-            System.out.println("1. Hien thi danh sach khach hang");
-            System.out.println("2. Them khach hang");
-            System.out.println("3. Hien thi danh sach khuyen mai");
-            System.out.println("4. Them khuyen mai");
-            System.out.println("5. Xac dinh khach hang khi lap hoa don (thu)");
-            System.out.println("6. Quan ly san pham (giao dien)");
-            System.out.println("7. Quan ly san pham (console)");
-            System.out.println("8. Xuat hoa don va thanh toan");
-            System.out.println("9. Quan ly nhan vien");
-            System.out.println("0. Thoat");
+            System.out.println("1. Quan ly san pham");
+            System.out.println("2. Quan ly khach hang");
+            System.out.println("3. Quan ly nhan vien");
+            System.out.println("4. Quan ly nha cung cap");
+            System.out.println("5. Quan ly hoa don");
+            System.out.println("6. Quan ly phieu nhap hang");
+            System.out.println("7. Quan ly chi tiet hoa don");
+            System.out.println("8. Quan ly chi tiet phieu nhap");
+            System.out.println("9. Luu du lieu ra file");
+            System.out.println("0. Thoat (tu dong luu)");
             System.out.print("Chon: ");
 
             try {
                 chon = Integer.parseInt(sc.nextLine().trim());
             } catch (NumberFormatException e) {
+                System.out.println("Vui long nhap so tu 0 den 9!");
                 chon = -1;
+                continue;
             }
 
             switch (chon) {
                 case 1:
-                    qlKH.hienThiDanhSach();
+                    QLDSSP.menu();
                     break;
-
                 case 2:
-                    qlKH.themKhachHang();
+                    QLDSKH.menu();
                     break;
-
                 case 3:
-                    qlKM.hienThiDanhSach();
+                    QLDSNV.menu();
                     break;
-
                 case 4:
-                    qlKM.themKhuyenMai();
+                    QLDSNCC.menu();
                     break;
-
                 case 5:
-                    qlKH.timKhachDeLapHoaDon();
+                    QLDSHD.menu();
                     break;
-
                 case 6:
-                    SwingUtilities.invokeLater(() ->
-                            new ManHinhSanPham().setVisible(true)
-                    );
+                    QLDSPNH.menu();
                     break;
-
                 case 7:
-                    QuanLySanPham.menu(sc);
+                    QLDSCTHD.menu();
                     break;
-
                 case 8:
-                    SwingUtilities.invokeLater(() ->
-                            new QUAN_LY_HOA_DON().setVisible(true)
-                    );
+                    QLDSCTPNH.menu();
                     break;
-
                 case 9:
-                    menuNhanVien(sc, qlNV);
+                    QLDA.ghiTatCa();
+                    System.out.println("Da luu du lieu ra file!");
                     break;
-
                 case 0:
-                    System.out.println(
-                            "Tong khach hang da tao trong phien: "
-                                    + KhachHang.getDem()
-                    );
+                    QLDA.ghiTatCa();
+                    System.out.println("Da luu du lieu. Tam biet!");
                     break;
-
                 default:
                     System.out.println("Lua chon khong hop le!");
             }
-
         } while (chon != 0);
     }
-        private static void menuNhanVien(
-                Scanner sc, QUAN_LY_NHAN_VIEN qlNV) {
-
-            String chon;
-
-            do {
-                System.out.println("\n===== QUAN LY NHAN VIEN =====");
-                System.out.println("1. Hien thi danh sach");
-                System.out.println("2. Them nhan vien");
-                System.out.println("3. Tim nhan vien");
-                System.out.println("4. Sua nhan vien");
-                System.out.println("5. Xoa nhan vien");
-                System.out.println("0. Quay lai");
-                System.out.print("Chon: ");
-
-                chon = sc.nextLine().trim();
-
-                switch (chon) {
-                    case "1":
-                        qlNV.hienThiDanhSach();
-                        break;
-
-                    case "2": {
-                        System.out.print("Ma NV: ");
-                        String ma = sc.nextLine();
-
-                        System.out.print("Ho ten: ");
-                        String ten = sc.nextLine();
-
-                        System.out.print("So dien thoai: ");
-                        String sdt = sc.nextLine();
-
-                        System.out.print("Chuc vu: ");
-                        String chucVu = sc.nextLine();
-
-                        System.out.print("Luong: ");
-                        try {
-                            double luong =
-                                    Double.parseDouble(sc.nextLine());
-
-                            if (!Double.isFinite(luong) || luong < 0) {
-                                System.out.println("Luong khong hop le!");
-                                break;
-                            }
-
-                            NHAN_VIEN nv = new NHAN_VIEN(
-                                    ma, ten, sdt, chucVu, luong, null
-                            );
-
-                            if (qlNV.themNhanVien(nv)) {
-                                System.out.println("Them thanh cong!");
-                            } else {
-                                System.out.println("Them that bai!");
-                            }
-                        } catch (NumberFormatException e) {
-                            System.out.println("Luong phai la so!");
-                        }
-                        break;
-                    }
-
-                    case "3": {
-                        System.out.print("Nhap ma NV: ");
-                        String ma = sc.nextLine();
-
-                        NHAN_VIEN nv = qlNV.timNhanVien(ma);
-
-                        if (nv != null) {
-                            nv.hienThiThongTin();
-                        } else {
-                            System.out.println("Khong tim thay!");
-                        }
-                        break;
-                    }
-
-                    case "4": {
-                        System.out.print("Ma NV can sua: ");
-                        String ma = sc.nextLine();
-
-                        if (qlNV.timNhanVien(ma) == null) {
-                            System.out.println("Khong tim thay!");
-                            break;
-                        }
-
-                        System.out.print("Ho ten moi: ");
-                        String ten = sc.nextLine();
-
-                        System.out.print("SDT moi: ");
-                        String sdt = sc.nextLine();
-
-                        System.out.print("Chuc vu moi: ");
-                        String chucVu = sc.nextLine();
-
-                        System.out.print("Luong moi: ");
-                        try {
-                            double luong =
-                                    Double.parseDouble(sc.nextLine());
-
-                            if (!Double.isFinite(luong) || luong < 0) {
-                                System.out.println("Luong khong hop le!");
-                                break;
-                            }
-
-                            boolean ok = qlNV.suaNhanVien(
-                                    ma, ten, sdt, chucVu, luong
-                            );
-
-                            System.out.println(
-                                    ok ? "Sua thanh cong!" : "Sua that bai!"
-                            );
-                        } catch (NumberFormatException e) {
-                            System.out.println("Luong phai la so!");
-                        }
-                        break;
-                    }
-
-                    case "5": {
-                        System.out.print("Ma NV can xoa: ");
-                        String ma = sc.nextLine();
-
-                        boolean ok = qlNV.xoaNhanVien(ma);
-
-                        System.out.println(
-                                ok ? "Xoa thanh cong!" : "Khong tim thay!"
-                        );
-                        break;
-                    }
-
-                    case "0":
-                        System.out.println("Quay lai menu chinh.");
-                        break;
-
-                    default:
-                        System.out.println("Lua chon khong hop le!");
-                }
-
-            } while (!chon.equals("0"));
-        }
-
-    }
-
+}
